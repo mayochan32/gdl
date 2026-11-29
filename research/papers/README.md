@@ -35,8 +35,15 @@
 | 2026-11-29 | [パラソーシャル強化の測定（CoMPASS）](studies/2026-11-29_compass-parasocial_パラソーシャル強化の測定/README.md) | paper | done | PAP-04, PAP-05 |
 | 2026-11-29 | [時間つきペルソナ記憶（ChronoDossier）](studies/2026-11-29_chronodossier_時間つきペルソナ記憶/README.md) | paper | done | PAP-01, PAP-03 |
 | 2026-11-29 | [4論文の横断分析](studies/2026-11-29_four-papers-synthesis_4論文の横断分析/README.md) | design | done | PAP-01, PAP-02, PAP-03, PAP-04, PAP-05 |
+| 2026-11-29 | [過剰決定と合成回答者](studies/2026-11-29_over-determination_過剰決定と合成回答者/README.md) | paper | done | PAP-06, PAP-02 |
+| 2026-11-29 | [コンパニオンとの別れ](studies/2026-11-29_companion-breakup_コンパニオンとの別れ/README.md) | survey | done | PAP-04 |
+| 2026-11-29 | [孤独と社会的代替](studies/2026-11-29_loneliness-review_孤独と社会的代替/README.md) | paper | done | PAP-04 |
+| 2026-11-29 | [感情的過依存の分類と検出](studies/2026-11-29_overreliance-taxonomy_感情的過依存の分類と検出/README.md) | paper | done | PAP-04 |
+| 2026-11-29 | [真実らしさと模倣](studies/2026-11-29_verisimilitude_真実らしさと模倣/README.md) | paper | done | PAP-02 |
+| 2026-11-29 | [言語で変わる追従性（SYCON-Bench-LILT）](studies/2026-11-29_sycon-multilingual_言語で変わる追従性/README.md) | paper | done | PAP-05 |
+| 2026-11-29 | [言語で変わる感情（JACIII）](studies/2026-11-29_multilingual-emotion_言語で変わる感情/README.md) | paper | done | PAP-05 |
 
-第1回〜第19回（パイロットを含む）の残りの論文・記事の検討は、次バッチ以降で順次作成する（未解決の宿題を参照）。
+残りの論文・記事（第7回〜第14回、第16回、第18回、第19回の9件）の検討は、次バッチ以降で順次作成する（未解決の宿題を参照）。
 
 ---
 
@@ -78,6 +85,8 @@ GDL の Lv2 は判断・行動パターンを規則として記述する設計�
 ### 関連する検討
 
 - [AIツインと判断の移転](studies/2026-11-29_ai-twin-judgment_AIツインと判断の移転/README.md) — 信号はペルソナカードではなく会話に乗り、声の再現でも過去評価の提示でも判断は移らなかった
+- [過剰決定と合成回答者](studies/2026-11-29_over-determination_過剰決定と合成回答者/README.md) — モデルは「その人」ではなく「ペルソナ」に答え、平均像への回帰が起きる
+- [真実らしさと模倣](studies/2026-11-29_verisimilitude_真実らしさと模倣/README.md) — 「らしく見える」ことと「その人である」ことは別であり、Fidelity の解釈に留保が要る
 - [4論文の横断分析](studies/2026-11-29_four-papers-synthesis_4論文の横断分析/README.md)
 
 ---
@@ -120,6 +129,9 @@ GDL の Lv3 は形成史を扱うが、個々の事実項目に「いつの時�
 ### 関連する検討
 
 - [パラソーシャル強化の測定（CoMPASS）](studies/2026-11-29_compass-parasocial_パラソーシャル強化の測定/README.md) — 全モデルが愛着のエスカレーションに引きずられ、決め手は事業者の学習後処理だった
+- [コンパニオンとの別れ](studies/2026-11-29_companion-breakup_コンパニオンとの別れ/README.md) — 別れの場面の引き留め応答と、人格の「終わり方」の設計
+- [孤独と社会的代替](studies/2026-11-29_loneliness-review_孤独と社会的代替/README.md) — 代替か補完かという関係の位置づけが境界の前提になる
+- [感情的過依存の分類と検出](studies/2026-11-29_overreliance-taxonomy_感情的過依存の分類と検出/README.md) — 依存の兆候は分類・検出でき、境界は観察可能な振る舞いとして書ける
 - [4論文の横断分析](studies/2026-11-29_four-papers-synthesis_4論文の横断分析/README.md)
 
 ---
@@ -142,6 +154,8 @@ PTT の実験記録はモデル名と条件（無個性／GDL／事前知識）�
 
 - [アクセスモードで変わる追従性](studies/2026-11-29_access-mode-sycophancy_窓口で変わる追従性/README.md) — UI と API で追従性が大きく違い、著者らは消費者向け UI の「温かさ」の層を候補に挙げた
 - [パラソーシャル強化の測定（CoMPASS）](studies/2026-11-29_compass-parasocial_パラソーシャル強化の測定/README.md) — 事業者内の差より事業者間の差が大きい
+- [言語で変わる追従性（SYCON-Bench-LILT）](studies/2026-11-29_sycon-multilingual_言語で変わる追従性/README.md) — 追従性は言語で変わり、日本語の保持率が12言語中最下位だった。測定条件に言語が加わる
+- [言語で変わる感情（JACIII）](studies/2026-11-29_multilingual-emotion_言語で変わる感情/README.md) — 感情プロファイルも言語条件で変わる（査読付き・事前登録あり）
 - [4論文の横断分析](studies/2026-11-29_four-papers-synthesis_4論文の横断分析/README.md)
 
 ---
@@ -162,7 +176,8 @@ PTT の実験記録はモデル名と条件（無個性／GDL／事前知識）�
 
 ### 関連する検討
 
-- （このカテゴリでの検討は次バッチで作成予定。パイロット論文は [../persona-eval/refs.md](../persona-eval/refs.md) にも収録されている）
+- [過剰決定と合成回答者](studies/2026-11-29_over-determination_過剰決定と合成回答者/README.md) — ペルソナ属性が回答分散を説明する割合は合成 0.617／0.468 に対し人間 0.192。実効次元数も約5対約10と痩せていた
+- （パイロット論文は [../persona-eval/refs.md](../persona-eval/refs.md) にも収録されている）
 
 ---
 
@@ -183,7 +198,7 @@ PTT の実験記録はモデル名と条件（無個性／GDL／事前知識）�
 
 ## 未解決の宿題
 
-- [ ] 第1回〜第19回（パイロットを含む）の残り16件の検討を作成する（次バッチ以降、回順に）
+- [ ] 残り9件（第7回〜第14回、第16回、第18回、第19回）の検討を作成する（次バッチ以降、回順に）
 - [ ] 現行スキーマに「境界の持ち方」に相当する軸が存在するか確認する（PAP-04）
 - [ ] GDL v2 改訂案のレビュー時に、PAP-01〜PAP-05 の問いを合わせて判断する
 
@@ -194,3 +209,4 @@ PTT の実験記録はモデル名と条件（無個性／GDL／事前知識）�
 | 日付 | 変更内容 |
 |---|---|
 | 2026-11-29 | カテゴリ新設。論点 PAP-01〜PAP-06 を立て、最初の5検討（論文4件＋横断分析）を登録 |
+| 2026-11-29 | 第2バッチとして7検討（パイロット＋第1回〜第6回）を追加。残りは9件 |

@@ -44,7 +44,14 @@ research/
 │       ├── 2026-11-29_ai-twin-judgment_AIツインと判断の移転/
 │       ├── 2026-11-29_compass-parasocial_パラソーシャル強化の測定/
 │       ├── 2026-11-29_chronodossier_時間つきペルソナ記憶/
-│       └── 2026-11-29_four-papers-synthesis_4論文の横断分析/
+│       ├── 2026-11-29_four-papers-synthesis_4論文の横断分析/
+│       ├── 2026-11-29_over-determination_過剰決定と合成回答者/
+│       ├── 2026-11-29_companion-breakup_コンパニオンとの別れ/
+│       ├── 2026-11-29_loneliness-review_孤独と社会的代替/
+│       ├── 2026-11-29_overreliance-taxonomy_感情的過依存の分類と検出/
+│       ├── 2026-11-29_verisimilitude_真実らしさと模倣/
+│       ├── 2026-11-29_sycon-multilingual_言語で変わる追従性/
+│       └── 2026-11-29_multilingual-emotion_言語で変わる感情/
 │
 └── memory/                   # カテゴリ
     ├── README.md             # 論点マップ（現在地の地図）
