@@ -4,7 +4,7 @@
 > このファイルが `research/` の運用ルールの正本です。リポジトリ全体のルールは [../AGENTS.md](../AGENTS.md) を見てください。
 
 - 制定: 2026-10-10
-- 最終更新: 2026-10-10
+- 最終更新: 2026-11-25
 
 ---
 
@@ -13,6 +13,7 @@
 | フォルダ | 日本語名 | 論点コード | 状態 | 概要 |
 |---|---|---|---|---|
 | [memory/](memory/) | 記憶 | MEM | 検討中 | GDLで記憶をどう扱うか |
+| [persona-eval/](persona-eval/) | 人格評価 | PTE | 検討中 | 人格の再現をどう測るか（PTTの床・天井・キー） |
 
 ---
 
@@ -24,6 +25,14 @@ research/
 ├── _templates/
 │   ├── category/             # 新しいカテゴリのひな形（README.md / baseline.md / refs.md）
 │   └── study/                # 新しい検討のひな形（README.md）
+│
+├── persona-eval/             # カテゴリ（人格評価）
+│   ├── README.md             # 論点マップ
+│   ├── baseline.md           # 議論の出発点
+│   ├── refs.md               # 文献リスト
+│   └── studies/              # 個別の検討
+│       └── 2026-11-25_ptt-motoko-trial_草薙素子PTTトライアル/
+│           └── README.md
 │
 └── memory/                   # カテゴリ
     ├── README.md             # 論点マップ（現在地の地図）
