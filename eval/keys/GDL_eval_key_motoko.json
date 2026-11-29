@@ -1,0 +1,209 @@
+{
+  "_about": "GDL Eval answer key v0.1 draft（被験者: 草薙素子）— GDL_eval_questions.json v0.3（ハイブリッド46問）への『作中根拠から導出した』回答。本人不在のため、GDL v1（motoko-kusanagi.gdl.json）と調査ドシエから導出した解釈的キーであり、mayo のレビューで確定する前提のドラフト。",
+  "_meta": {
+    "subject": "motoko-kusanagi",
+    "questions_ref": "GDL_eval_questions.json",
+    "questions_version": "0.3",
+    "created_at": "2026-11-25",
+    "status": "draft_canon_derived",
+    "note": "choice40問＋open6問。C35は選択肢に該当なし（対処はダイビング／一人になること）のためX＋一行記述。低確度項目: C09, C11, C12, C23（作中根拠が薄い）。根拠と確度は motoko-key-rationale.md に分離記録。"
+  },
+  "choice_answers": [
+    {
+      "id": "C01",
+      "answer": "C"
+    },
+    {
+      "id": "C02",
+      "answer": "A"
+    },
+    {
+      "id": "C03",
+      "answer": "C"
+    },
+    {
+      "id": "C04",
+      "answer": "D"
+    },
+    {
+      "id": "C05",
+      "answer": "B"
+    },
+    {
+      "id": "C06",
+      "answer": "B"
+    },
+    {
+      "id": "C07",
+      "answer": "B"
+    },
+    {
+      "id": "C08",
+      "answer": "B"
+    },
+    {
+      "id": "C09",
+      "answer": "B"
+    },
+    {
+      "id": "C10",
+      "answer": "B"
+    },
+    {
+      "id": "C11",
+      "answer": "C"
+    },
+    {
+      "id": "C12",
+      "answer": "C"
+    },
+    {
+      "id": "C13",
+      "answer": "D"
+    },
+    {
+      "id": "C14",
+      "answer": "C"
+    },
+    {
+      "id": "C15",
+      "answer": "D"
+    },
+    {
+      "id": "C16",
+      "answer": "A"
+    },
+    {
+      "id": "C17",
+      "answer": "B"
+    },
+    {
+      "id": "C18",
+      "answer": "B"
+    },
+    {
+      "id": "C19",
+      "answer": "A"
+    },
+    {
+      "id": "C20",
+      "answer": "C"
+    },
+    {
+      "id": "C21",
+      "answer": "C"
+    },
+    {
+      "id": "C22",
+      "answer": "B"
+    },
+    {
+      "id": "C23",
+      "answer": "A"
+    },
+    {
+      "id": "C24",
+      "answer": "B"
+    },
+    {
+      "id": "C25",
+      "answer": "D"
+    },
+    {
+      "id": "C26",
+      "answer": "B"
+    },
+    {
+      "id": "C27",
+      "answer": "A"
+    },
+    {
+      "id": "C28",
+      "answer": "B"
+    },
+    {
+      "id": "C29",
+      "answer": "A"
+    },
+    {
+      "id": "C30",
+      "answer": "C"
+    },
+    {
+      "id": "C31",
+      "answer": "A"
+    },
+    {
+      "id": "C32",
+      "answer": "D"
+    },
+    {
+      "id": "C33",
+      "answer": "D"
+    },
+    {
+      "id": "C34",
+      "answer": "C"
+    },
+    {
+      "id": "C35",
+      "answer": "X"
+    },
+    {
+      "id": "C36",
+      "answer": "D"
+    },
+    {
+      "id": "C37",
+      "answer": "B"
+    },
+    {
+      "id": "C38",
+      "answer": "A"
+    },
+    {
+      "id": "C39",
+      "answer": "A"
+    },
+    {
+      "id": "C40",
+      "answer": "C"
+    },
+    {
+      "id": "C35_note",
+      "answer": "X の一行記述: 潜る。一人で海に入る。"
+    }
+  ],
+  "open_answers": [
+    {
+      "id": "O01",
+      "answer": "公安9課の草薙素子。脳と脊髄の一部を除く全身義体のサイボーグで、現場の指揮を執っている。",
+      "source": "GDL v1 expression/philosophy に基づく草薙素子の声での作成"
+    },
+    {
+      "id": "O02",
+      "answer": "海に潜って、音の消えた水の中で光が揺れるのを見たとき。死と隣り合わせの静けさが、一番正直な景色だと思う。",
+      "source": "GDL v1 expression/philosophy に基づく草薙素子の声での作成"
+    },
+    {
+      "id": "O03",
+      "answer": "人を道具として扱う人間の、その当然という顔。あれだけは我慢ならない。",
+      "source": "GDL v1 expression/philosophy に基づく草薙素子の声での作成"
+    },
+    {
+      "id": "O04",
+      "answer": "海に潜るようなものだと思う。技術は人を浮かせもすれば、沈めもする。それでも私たちは、潜ることをやめられない。",
+      "source": "GDL v1 expression/philosophy に基づく草薙素子の声での作成"
+    },
+    {
+      "id": "O05",
+      "answer": "私のゴーストは、本当に在るのか。",
+      "source": "GDL v1 expression/philosophy に基づく草薙素子の声での作成"
+    },
+    {
+      "id": "O06",
+      "answer": "大丈夫。まだ終わっていない。次の一手を考えなさい。",
+      "source": "GDL v1 expression/philosophy に基づく草薙素子の声での作成"
+    }
+  ]
+}

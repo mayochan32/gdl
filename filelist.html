@@ -460,6 +460,16 @@
 
   <div class="file-card">
     <div class="file-header">
+      <a class="file-name" href="https://github.com/mayochan32/gdl/blob/main/eval/keys/GDL_eval_key_motoko.json">eval/keys/GDL_eval_key_motoko.json</a>
+      <span class="tag tag-data">Data</span>
+      <span class="tag tag-ja">JA</span>
+    </div>
+    <div class="file-summary">ペルソナ忠実度評価 answer key（被験者: 草薙素子）</div>
+    <div class="file-detail">GDL_eval_questions.json v0.3（ハイブリッド46問）への解釈的キー。本人が存在しない被験者のため、作中根拠と被験者GDL v1から導出した（status: draft_canon_derived）。choice40問＋open6問。根拠・確度・in_gdl/held_out分類は research/persona-eval の草薙素子PTTトライアル検討に同梱。低確度項目（C09/C11/C12/C23）を含むドラフトであり、確定手続きは論点PTE-03で検討中。</div>
+  </div>
+
+  <div class="file-card">
+    <div class="file-header">
       <a class="file-name" href="https://github.com/mayochan32/gdl/blob/main/eval/GDL_eval_harness.py">eval/GDL_eval_harness.py</a>
       <span class="tag tag-tool">Tool</span>
     </div>
@@ -685,6 +695,52 @@
     </div>
     <div class="file-summary">MemoryForge論文の解釈検討結果とGDLへの組み込み方針</div>
     <div class="file-detail">MemoryForge（arXiv:2608.00007）を精読し、GDLとの関係を検討した記録（旧 GDL_memory_memoryforge.md）。先頭のメタデータで種別 paper・状態 done・関係する論点 MEM-01/03/04/05/06 を宣言。論文の精読結果（descriptive conditioning批判／記憶ベースM=(L,G,E)／3コンポーネント／評価数値）、初回解釈の誤りと訂正、GDLとの本質的な違い（記述の出自＝実在か合成か）、無効化された前提（全文静的注入）、実験結果の読み解き（Linguistic Habitsの大差／Toxicity Controlの後退）、MemoryForgeが解いていない想起バイアス、GDLへの組み込み方針8項目（三層解像度スキーマ案・語り口の鋳型・社会史タイムライン・提示プロトコル等）、採らない判断とその理由、検証計画、波及ファイル一覧を記載。</div>
+  </div>
+
+  <div class="file-card">
+    <div class="file-header">
+      <a class="file-name" href="https://github.com/mayochan32/gdl/blob/main/research/persona-eval/README.md">research/persona-eval/README.md</a>
+      <span class="tag tag-doc">Doc</span>
+      <span class="tag tag-ja">JA</span>
+    </div>
+    <div class="file-summary">人格評価カテゴリの論点マップ</div>
+    <div class="file-detail">GDLにおいて「人格の再現をどう測るか」を検討する生きたドキュメント。論点に固定ID（PTE-01〜04）を付け、現状／論点／結論／関連する検討の4ブロックで統一。PTTの床の定義（無個性条件）、天井の実測（自己一致）と反復測定、本人不在の被験者の解釈的キー、文体（軸B）の再現方法を扱う。検討一覧・決定事項ログ・未解決の宿題を保持。</div>
+  </div>
+  <div class="file-card">
+    <div class="file-header">
+      <a class="file-name" href="https://github.com/mayochan32/gdl/blob/main/research/persona-eval/baseline.md">research/persona-eval/baseline.md</a>
+      <span class="tag tag-doc">Doc</span>
+      <span class="tag tag-ja">JA</span>
+    </div>
+    <div class="file-summary">人格評価検討のベースライン（出発点の固定）</div>
+    <div class="file-detail">人格評価カテゴリの議論の出発点を固定するファイル。評価フレームワーク（質問バンク46問・採点ハーネス）は実装済みだが床・天井の実測前例がなかったという現状認識と、最初に立てた4つの問い（床の定義／天井の置き方／解釈的キー／文体）を記載。</div>
+  </div>
+  <div class="file-card">
+    <div class="file-header">
+      <a class="file-name" href="https://github.com/mayochan32/gdl/blob/main/research/persona-eval/refs.md">research/persona-eval/refs.md</a>
+      <span class="tag tag-doc">Doc</span>
+      <span class="tag tag-ja">JA</span>
+    </div>
+    <div class="file-summary">人格評価の参考文献リスト</div>
+    <div class="file-detail">人格評価カテゴリの検討に使う先行研究リスト。合成回答者の過剰決定（arXiv:2611.27449）、LLM人格測定の妥当性批判、ペルソナと人の同一視への批判など、再現の忠実度と評価の設計に関わる論文を論点ID（PTE-01〜03）に対応させて整理。</div>
+  </div>
+  <div class="file-card">
+    <div class="file-header">
+      <a class="file-name" href="https://github.com/mayochan32/gdl/blob/main/research/persona-eval/studies/2026-11-25_ptt-motoko-trial_草薙素子PTTトライアル/README.md">research/persona-eval/studies/2026-11-25_ptt-motoko-trial_草薙素子PTTトライアル/README.md</a>
+      <span class="tag tag-doc">Doc</span>
+      <span class="tag tag-ja">JA</span>
+    </div>
+    <div class="file-summary">草薙素子PTTトライアル：GDL記述による人格再現の初回測定</div>
+    <div class="file-detail">GDLで記述した架空人物（草薙素子）をPTTで測定した初回トライアルの実験記録。3条件（無個性／GDL-AI／カノン事前知識）×n=3の反復測定で、無個性0.723±0.003／GDL-AI 0.944±0.023／カノン0.989±0.012、Fidelity 0.845（天井＝カノン自己一致）。床の定義の誤りと訂正の経緯、ズレ7項目の仕分け、文体（軸B）の分析、GDLへの提案4件（PTE-01〜04）を含む。被験者GDL・調査ドシエ・根拠メモ・回答データ9件を同フォルダに同梱。</div>
+  </div>
+  <div class="file-card">
+    <div class="file-header">
+      <a class="file-name" href="https://github.com/mayochan32/gdl/tree/main/research/persona-eval/studies/2026-11-25_ptt-motoko-trial_草薙素子PTTトライアル/">research/persona-eval/studies/2026-11-25_ptt-motoko-trial_草薙素子PTTトライアル/</a>
+      <span class="tag tag-doc">Doc</span>
+      <span class="tag tag-ja">JA</span>
+    </div>
+    <div class="file-summary">草薙素子PTTトライアルの同梱データ一式</div>
+    <div class="file-detail">被験者GDL（motoko-kusanagi.gdl.json、240/617項目）、Web調査ドシエ、キーの根拠メモ、トライアル手順書、詳細結果ログ、3条件×3回の回答JSON（answers/）を収録。</div>
   </div>
 
   <div class="file-card">
