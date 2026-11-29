@@ -4,7 +4,7 @@
 > 議論の出発点は [baseline.md](baseline.md)、文献リストは [refs.md](refs.md)、個別の検討は [studies/](studies/) にあります。
 
 - 着手: 2026-11-29
-- 最終更新: 2026-11-29
+- 最終更新: 2026-11-30
 - ステータス: **検討中**
 - 論点コード: PAP
 - 対象スキーマ: GDL_schema.json v1.0
@@ -28,20 +28,22 @@
 
 ## 検討一覧
 
-| 着手日 | 検討 | 種別 | 状態 | 関係する論点 |
-|---|---|---|---|---|
-| 2026-11-29 | [アクセスモードで変わる追従性](studies/2026-11-29_access-mode-sycophancy_窓口で変わる追従性/README.md) | paper | done | PAP-05 |
-| 2026-11-29 | [AIツインと判断の移転](studies/2026-11-29_ai-twin-judgment_AIツインと判断の移転/README.md) | paper | done | PAP-02 |
-| 2026-11-29 | [パラソーシャル強化の測定（CoMPASS）](studies/2026-11-29_compass-parasocial_パラソーシャル強化の測定/README.md) | paper | done | PAP-04, PAP-05 |
-| 2026-11-29 | [時間つきペルソナ記憶（ChronoDossier）](studies/2026-11-29_chronodossier_時間つきペルソナ記憶/README.md) | paper | done | PAP-01, PAP-03 |
-| 2026-11-29 | [4論文の横断分析](studies/2026-11-29_four-papers-synthesis_4論文の横断分析/README.md) | design | done | PAP-01, PAP-02, PAP-03, PAP-04, PAP-05 |
-| 2026-11-29 | [過剰決定と合成回答者](studies/2026-11-29_over-determination_過剰決定と合成回答者/README.md) | paper | done | PAP-06, PAP-02 |
-| 2026-11-29 | [コンパニオンとの別れ](studies/2026-11-29_companion-breakup_コンパニオンとの別れ/README.md) | survey | done | PAP-04 |
-| 2026-11-29 | [孤独と社会的代替](studies/2026-11-29_loneliness-review_孤独と社会的代替/README.md) | paper | done | PAP-04 |
-| 2026-11-29 | [感情的過依存の分類と検出](studies/2026-11-29_overreliance-taxonomy_感情的過依存の分類と検出/README.md) | paper | done | PAP-04 |
-| 2026-11-29 | [真実らしさと模倣](studies/2026-11-29_verisimilitude_真実らしさと模倣/README.md) | paper | done | PAP-02 |
-| 2026-11-29 | [言語で変わる追従性（SYCON-Bench-LILT）](studies/2026-11-29_sycon-multilingual_言語で変わる追従性/README.md) | paper | done | PAP-05 |
-| 2026-11-29 | [言語で変わる感情（JACIII）](studies/2026-11-29_multilingual-emotion_言語で変わる感情/README.md) | paper | done | PAP-05 |
+「SNS回」は、SNS投稿シリーズ「人格AIと読み解く」の回数（タイトル接頭辞【人格AI第xx回】と対応）。
+
+| SNS回 | 着手日 | 検討 | 種別 | 状態 | 関係する論点 |
+|---|---|---|---|---|---|
+| 第15回 | 2026-11-29 | [アクセスモードで変わる追従性](studies/2026-11-29_access-mode-sycophancy_窓口で変わる追従性/README.md) | paper | done | PAP-05 |
+| 第17回 | 2026-11-29 | [AIツインと判断の移転](studies/2026-11-29_ai-twin-judgment_AIツインと判断の移転/README.md) | paper | done | PAP-02 |
+| 第20回 | 2026-11-29 | [パラソーシャル強化の測定（CoMPASS）](studies/2026-11-29_compass-parasocial_パラソーシャル強化の測定/README.md) | paper | done | PAP-04, PAP-05 |
+| 第21回 | 2026-11-29 | [時間つきペルソナ記憶（ChronoDossier）](studies/2026-11-29_chronodossier_時間つきペルソナ記憶/README.md) | paper | done | PAP-01, PAP-03 |
+| 第15・17・20・21回 | 2026-11-29 | [4論文の横断分析](studies/2026-11-29_four-papers-synthesis_4論文の横断分析/README.md) | design | done | PAP-01, PAP-02, PAP-03, PAP-04, PAP-05 |
+| パイロット | 2026-11-29 | [過剰決定と合成回答者](studies/2026-11-29_over-determination_過剰決定と合成回答者/README.md) | paper | done | PAP-06, PAP-02 |
+| 第1回 | 2026-11-29 | [コンパニオンとの別れ](studies/2026-11-29_companion-breakup_コンパニオンとの別れ/README.md) | survey | done | PAP-04 |
+| 第2回 | 2026-11-29 | [孤独と社会的代替](studies/2026-11-29_loneliness-review_孤独と社会的代替/README.md) | paper | done | PAP-04 |
+| 第3回 | 2026-11-29 | [感情的過依存の分類と検出](studies/2026-11-29_overreliance-taxonomy_感情的過依存の分類と検出/README.md) | paper | done | PAP-04 |
+| 第4回 | 2026-11-29 | [真実らしさと模倣](studies/2026-11-29_verisimilitude_真実らしさと模倣/README.md) | paper | done | PAP-02 |
+| 第5回 | 2026-11-29 | [言語で変わる追従性（SYCON-Bench-LILT）](studies/2026-11-29_sycon-multilingual_言語で変わる追従性/README.md) | paper | done | PAP-05 |
+| 第6回 | 2026-11-29 | [言語で変わる感情（JACIII）](studies/2026-11-29_multilingual-emotion_言語で変わる感情/README.md) | paper | done | PAP-05 |
 
 残りの論文・記事（第7回〜第14回、第16回、第18回、第19回の9件）の検討は、次バッチ以降で順次作成する（未解決の宿題を参照）。
 
@@ -209,4 +211,5 @@ PTT の実験記録はモデル名と条件（無個性／GDL／事前知識）�
 | 日付 | 変更内容 |
 |---|---|
 | 2026-11-29 | カテゴリ新設。論点 PAP-01〜PAP-06 を立て、最初の5検討（論文4件＋横断分析）を登録 |
+| 2026-11-30 | 検討一覧に「SNS回」カラムを追加し、各検討を SNS投稿シリーズの回数と紐づけた。refs.md でも回を独立カラムにした |
 | 2026-11-29 | 第2バッチとして7検討（パイロット＋第1回〜第6回）を追加。残りは9件 |
