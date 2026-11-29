@@ -4,7 +4,7 @@
 > このファイルが `research/` の運用ルールの正本です。リポジトリ全体のルールは [../AGENTS.md](../AGENTS.md) を見てください。
 
 - 制定: 2026-10-10
-- 最終更新: 2026-11-25
+- 最終更新: 2026-11-29
 
 ---
 
@@ -14,6 +14,7 @@
 |---|---|---|---|---|
 | [memory/](memory/) | 記憶 | MEM | 検討中 | GDLで記憶をどう扱うか |
 | [persona-eval/](persona-eval/) | 人格評価 | PTE | 検討中 | 人格の再現をどう測るか（PTTの床・天井・キー） |
+| [papers/](papers/) | 論文からの知見 | PAP | 検討中 | SNS投稿シリーズで読んだ論文から、設計に効く知見を取り込む |
 
 ---
 
@@ -33,6 +34,17 @@ research/
 │   └── studies/              # 個別の検討
 │       └── 2026-11-25_ptt-motoko-trial_草薙素子PTTトライアル/
 │           └── README.md
+│
+├── papers/                   # カテゴリ（論文からの知見）
+│   ├── README.md             # 論点マップ
+│   ├── baseline.md           # 議論の出発点
+│   ├── refs.md               # 文献リスト（投稿シリーズ全件）
+│   └── studies/              # 個別の検討（1論文1フォルダ）
+│       ├── 2026-11-29_access-mode-sycophancy_窓口で変わる追従性/
+│       ├── 2026-11-29_ai-twin-judgment_AIツインと判断の移転/
+│       ├── 2026-11-29_compass-parasocial_パラソーシャル強化の測定/
+│       ├── 2026-11-29_chronodossier_時間つきペルソナ記憶/
+│       └── 2026-11-29_four-papers-synthesis_4論文の横断分析/
 │
 └── memory/                   # カテゴリ
     ├── README.md             # 論点マップ（現在地の地図）
