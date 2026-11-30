@@ -1,11 +1,11 @@
 # 論文からの知見 — 参考文献リスト
 
 > [README.md](README.md)（論点マップ）の検討に使う先行研究のリストです。
-> ★ = 精読メモ（検討）をこのカテゴリに作成済み。無印 = SNS投稿シリーズで内容を確認して取り上げたが、検討は未作成（次バッチ以降で作成）。2026-11-30 時点で、収録した全22件の検討が出揃っている。
+> ★ = 精読メモ（検討）をこのカテゴリに作成済み。無印 = SNS投稿シリーズで内容を確認して取り上げたが、検討は未作成（次バッチ以降で作成）。2026-12-01 時点で、収録した全24件の検討が出揃っている。
 > 「回」は SNS 投稿シリーズ「人格AIと読み解く」の回数（タイトル接頭辞と対応）。パイロットは番号なしの試行回。
 
 - 作成: 2026-11-29
-- 最終更新: 2026-11-30
+- 最終更新: 2026-12-01
 
 ---
 
@@ -29,6 +29,7 @@
 | 2-2 ★ | 第15回 | Klem, A. & Peters, U. アクセスモードで変わる社会的追従性 | arXiv:2611.28012 | 人格はモデル単体でなく配備層との合成。測定条件の明記 | PAP-05 | [検討](studies/2026-11-29_access-mode-sycophancy_窓口で変わる追従性/README.md) |
 | 2-3 ★ | 第17回 | Ye, W. et al. Can Your AI Twin Meet People for You? It Can Hold a Conversation. But What Does It Need to Judge Like You? | arXiv:2611.28692 | 信号はカードでなく会話に乗る。判断は記述で移らない | PAP-02 | [検討](studies/2026-11-29_ai-twin-judgment_AIツインと判断の移転/README.md) |
 | 2-4 ★ | 第20回 | Singh, S. et al. CoMPASS: A Multi-Turn Benchmark for Measuring LLM Reinforcement of Parasocial Behavior | arXiv:2611.25109 | 関係の過程を測る物差し。決め手は事業者の学習後処理 | PAP-04, PAP-05 | [検討](studies/2026-11-29_compass-parasocial_パラソーシャル強化の測定/README.md) |
+| 2-5 ★ | 第22回 | Llamelo, J. M. Feeling Over Fault: A Semantic Network Analysis of AI Sycophancy as Affective Overaccommodation | DOI: 10.31235/osf.io/2ndyf_v1 | 追従性は同意でなく評価の置き換え（感情的正当化）として現れる。判断回避は一致率では測れない | PAP-02, PAP-04 | [検討](studies/2026-12-01_feeling-over-fault_感情へのすり替えと判断回避/README.md) |
 
 ## 3. 言語と感情
 
@@ -52,6 +53,7 @@
 | # | 回 | 論文 | arXiv / DOI | なぜGDLに効くか | 関係する論点 | 精読メモ |
 |---|---|---|---|---|---|---|
 | 5-1 ★ | 第14回 | Campbell, C. & Rodd, D. PAM/GDA: governed durable adaptation | DOI: 10.3389/frobt.2026.2006209 | 永続的適応のガバナンスと「実効的忘却」。記憶カテゴリ（MEM）と相互リンク予定 | PAP-03 | [検討](studies/2026-11-30_governed-adaptation_適応のガバナンスと忘却/README.md) |
+| 5-2 ★ | 第23回 | Li, A., Weng, Y., You, Y., Hong, Y., & Guibas, L. Grounded in Imagination: Belief-Guided Embodied Task Planning in Uncertain, Dynamic Environments | arXiv:2611.37955 | AIが持つ相手の人物像は、確率つき・検証可能な仮説として表現できる。記述の形式・確度・出自・更新手続き | PAP-01, PAP-03 | [検討](studies/2026-12-01_beliefact_信念で計画するロボット/README.md) |
 
 ## 6. 社会・自己・身体
 
@@ -71,3 +73,4 @@
 | 2026-11-29 | 第2バッチの7件（パイロット、第1回〜第6回）に★と検討へのリンクを追加（作成済みは計11件） |
 | 2026-11-30 | 「回」を独立カラムにし、全22件を SNS投稿シリーズの回数と明示的に紐づけた |
 | 2026-11-30 | 第3バッチの11件に★と検討へのリンクを追加し、全22件の精読メモが出揃った |
+| 2026-12-01 | 第22回・第23回を追加し全24件とした。2件とも検討を作成し★とリンクを付けた |

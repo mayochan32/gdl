@@ -4,7 +4,7 @@
 > 議論の出発点は [baseline.md](baseline.md)、文献リストは [refs.md](refs.md)、個別の検討は [studies/](studies/) にあります。
 
 - 着手: 2026-11-29
-- 最終更新: 2026-11-30
+- 最終更新: 2026-12-01
 - ステータス: **検討中**
 - 論点コード: PAP
 - 対象スキーマ: GDL_schema.json v1.0
@@ -55,8 +55,10 @@
 | 第16回 | 2026-11-30 | [鏡像の誤認と身体図式](studies/2026-11-30_mirror-test_鏡像の誤認と身体図式/README.md) | paper | done | PAP-03 |
 | 第18回 | 2026-11-30 | [身体化と安全の乖離（SayDo）](studies/2026-11-30_saydo_身体化と安全の乖離/README.md) | paper | done | PAP-04 |
 | 第19回 | 2026-11-30 | [ゲーム内コンパニオンと心](studies/2026-11-30_game-companions_ゲーム内コンパニオンと心/README.md) | paper | done | PAP-04 |
+| 第22回 | 2026-12-01 | [感情へのすり替えと判断回避（Feeling Over Fault）](studies/2026-12-01_feeling-over-fault_感情へのすり替えと判断回避/README.md) | paper | done | PAP-02, PAP-04 |
+| 第23回 | 2026-12-01 | [信念で計画するロボット（BeliefAct）](studies/2026-12-01_beliefact_信念で計画するロボット/README.md) | paper | done | PAP-01, PAP-03 |
 
-2026-11-30 の第3バッチで、パイロット＋第1回〜第21回の全22件の検討が出揃った。今後は新しい回が公開されるたびに、その回の検討を追加していく。
+2026-11-30 の第3バッチで、パイロット＋第1回〜第21回の全22件の検討が出揃った。今後は新しい回が公開されるたびに、その回の検討を追加していく（第22回・第23回は 2026-12-01 の第4バッチで追加）。
 
 ---
 
@@ -79,6 +81,7 @@ GDL は JSON 形式の記述仕様であり、AI への渡し方（全文をそ�
 - [時間つきペルソナ記憶（ChronoDossier）](studies/2026-11-29_chronodossier_時間つきペルソナ記憶/README.md) — 失敗の大半が証拠の「提示の仕方」にあり、セクション全体の提示で修復された
 - [記述形式と文体の再現（PersonaFactory）](studies/2026-11-30_personafactory_記述形式と文体の再現/README.md) — 約74万件の合成ペルソナバンクで、記述の形式が文体の再現に効くことを示した
 - [有能すぎるペルソナ（AI Persona Dialogue Pipeline）](studies/2026-11-30_persona-dialogue-pipeline_有能すぎるペルソナ/README.md) — 記述から演技への変換で「有能化」の方向の歪みが入る
+- [信念で計画するロボット（BeliefAct）](studies/2026-12-01_beliefact_信念で計画するロボット/README.md) — 人物像の表現形式として、確率重み付きの自由形式Q&Aという固定スキーマとは別の選択肢を示した
 - [4論文の横断分析](studies/2026-11-29_four-papers-synthesis_4論文の横断分析/README.md)
 
 ---
@@ -106,6 +109,7 @@ GDL の Lv2 は判断・行動パターンを規則として記述する設計�
 - [有能すぎるペルソナ（AI Persona Dialogue Pipeline）](studies/2026-11-30_persona-dialogue-pipeline_有能すぎるペルソナ/README.md) — LLM 審査はペルソナの系統的なずれを見逃しうる。PTT 評価への警告
 - [過剰決定と合成回答者](studies/2026-11-29_over-determination_過剰決定と合成回答者/README.md) — モデルは「その人」ではなく「ペルソナ」に答え、平均像への回帰が起きる
 - [真実らしさと模倣](studies/2026-11-29_verisimilitude_真実らしさと模倣/README.md) — 「らしく見える」ことと「その人である」ことは別であり、Fidelity の解釈に留保が要る
+- [感情へのすり替えと判断回避（Feeling Over Fault）](studies/2026-12-01_feeling-over-fault_感情へのすり替えと判断回避/README.md) — 判断は移らないだけでなく、評価場面で回避され感情の受容に置き換わる。PTT に評価場面の設問が要る
 - [4論文の横断分析](studies/2026-11-29_four-papers-synthesis_4論文の横断分析/README.md)
 
 ---
@@ -130,6 +134,7 @@ GDL の Lv3 は形成史を扱うが、個々の事実項目に「いつの時�
 - [適応のガバナンスと忘却（PAM/GDA）](studies/2026-11-30_governed-adaptation_適応のガバナンスと忘却/README.md) — 実効的忘却と、事実のライフサイクル（狭める／訂正／反転／終了）
 - [覚えられていることの効果（Knocking on Mind's Door）](studies/2026-11-30_minds-door_覚えられていることの効果/README.md) — 記憶の継続性が、時間をまたいだ人格の体験を作る
 - [鏡像の誤認と身体図式](studies/2026-11-30_mirror-test_鏡像の誤認と身体図式/README.md) — 身体図式という自己モデルが人格の土台になる可能性
+- [信念で計画するロボット（BeliefAct）](studies/2026-12-01_beliefact_信念で計画するロボット/README.md) — 人物像は時点だけでなく、確度・出自・更新手続きを持つべきではないかという問い
 - [4論文の横断分析](studies/2026-11-29_four-papers-synthesis_4論文の横断分析/README.md)
 
 ---
@@ -157,6 +162,7 @@ GDL の Lv3 は形成史を扱うが、個々の事実項目に「いつの時�
 - [コンパニオンとの別れ](studies/2026-11-29_companion-breakup_コンパニオンとの別れ/README.md) — 別れの場面の引き留め応答と、人格の「終わり方」の設計
 - [孤独と社会的代替](studies/2026-11-29_loneliness-review_孤独と社会的代替/README.md) — 代替か補完かという関係の位置づけが境界の前提になる
 - [感情的過依存の分類と検出](studies/2026-11-29_overreliance-taxonomy_感情的過依存の分類と検出/README.md) — 依存の兆候は分類・検出でき、境界は観察可能な振る舞いとして書ける
+- [感情へのすり替えと判断回避（Feeling Over Fault）](studies/2026-12-01_feeling-over-fault_感情へのすり替えと判断回避/README.md) — 感情の妥当化と行為の評価を分けることは「判断の境界」であり、「優しい」記述はその振る舞いを規定していない
 - [4論文の横断分析](studies/2026-11-29_four-papers-synthesis_4論文の横断分析/README.md)
 
 ---
@@ -237,4 +243,5 @@ PTT の実験記録はモデル名と条件（無個性／GDL／事前知識）�
 | 2026-11-29 | カテゴリ新設。論点 PAP-01〜PAP-06 を立て、最初の5検討（論文4件＋横断分析）を登録 |
 | 2026-11-30 | 検討一覧に「SNS回」カラムを追加し、各検討を SNS投稿シリーズの回数と紐づけた。refs.md でも回を独立カラムにした |
 | 2026-11-30 | 第3バッチの検討11件（第7回〜第14回、第16回、第18回、第19回）を追加し、全22件が出揃った。各論点の「関連する検討」にも追加 |
+| 2026-12-01 | 第4バッチの検討2件（第22回 Feeling Over Fault、第23回 BeliefAct）を追加。各論点の「関連する検討」にも追加 |
 | 2026-11-29 | 第2バッチとして7検討（パイロット＋第1回〜第6回）を追加。残りは9件 |
