@@ -4,7 +4,7 @@
 > このファイルが `research/` の運用ルールの正本です。リポジトリ全体のルールは [../AGENTS.md](../AGENTS.md) を見てください。
 
 - 制定: 2026-10-10
-- 最終更新: 2026-11-29
+- 最終更新: 2026-11-30
 
 ---
 
@@ -45,6 +45,17 @@ research/
 │       ├── 2026-11-29_compass-parasocial_パラソーシャル強化の測定/
 │       ├── 2026-11-29_chronodossier_時間つきペルソナ記憶/
 │       ├── 2026-11-29_four-papers-synthesis_4論文の横断分析/
+│       ├── 2026-11-30_personafactory_記述形式と文体の再現/
+│       ├── 2026-11-30_minds-door_覚えられていることの効果/
+│       ├── 2026-11-30_persona-dialogue-pipeline_有能すぎるペルソナ/
+│       ├── 2026-11-30_logtopersona_行動ログからの人格推定/
+│       ├── 2026-11-30_agent-social-structure_エージェント社会の構造/
+│       ├── 2026-11-30_quirkymind_矛盾を消さない人格再現/
+│       ├── 2026-11-30_self-anchor_自己アンカー一貫性診断/
+│       ├── 2026-11-30_governed-adaptation_適応のガバナンスと忘却/
+│       ├── 2026-11-30_mirror-test_鏡像の誤認と身体図式/
+│       ├── 2026-11-30_saydo_身体化と安全の乖離/
+│       └── 2026-11-30_game-companions_ゲーム内コンパニオンと心/
 │       ├── 2026-11-29_over-determination_過剰決定と合成回答者/
 │       ├── 2026-11-29_companion-breakup_コンパニオンとの別れ/
 │       ├── 2026-11-29_loneliness-review_孤独と社会的代替/

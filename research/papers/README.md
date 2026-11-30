@@ -44,8 +44,19 @@
 | 第4回 | 2026-11-29 | [真実らしさと模倣](studies/2026-11-29_verisimilitude_真実らしさと模倣/README.md) | paper | done | PAP-02 |
 | 第5回 | 2026-11-29 | [言語で変わる追従性（SYCON-Bench-LILT）](studies/2026-11-29_sycon-multilingual_言語で変わる追従性/README.md) | paper | done | PAP-05 |
 | 第6回 | 2026-11-29 | [言語で変わる感情（JACIII）](studies/2026-11-29_multilingual-emotion_言語で変わる感情/README.md) | paper | done | PAP-05 |
+| 第7回 | 2026-11-30 | [記述形式と文体の再現（PersonaFactory）](studies/2026-11-30_personafactory_記述形式と文体の再現/README.md) | paper | done | PAP-01 |
+| 第8回 | 2026-11-30 | [覚えられていることの効果（Knocking on Mind's Door）](studies/2026-11-30_minds-door_覚えられていることの効果/README.md) | paper | done | PAP-03, PAP-04 |
+| 第9回 | 2026-11-30 | [有能すぎるペルソナ（AI Persona Dialogue Pipeline）](studies/2026-11-30_persona-dialogue-pipeline_有能すぎるペルソナ/README.md) | paper | done | PAP-02, PAP-01 |
+| 第10回 | 2026-11-30 | [行動ログからの人格推定（LogToPersona）](studies/2026-11-30_logtopersona_行動ログからの人格推定/README.md) | paper | done | PAP-02 |
+| 第11回 | 2026-11-30 | [エージェント社会の構造](studies/2026-11-30_agent-social-structure_エージェント社会の構造/README.md) | paper | done | PAP-02 |
+| 第12回 | 2026-11-30 | [矛盾を消さない人格再現（QuirkyMind）](studies/2026-11-30_quirkymind_矛盾を消さない人格再現/README.md) | paper | done | PAP-06 |
+| 第13回 | 2026-11-30 | [自己アンカー一貫性診断](studies/2026-11-30_self-anchor_自己アンカー一貫性診断/README.md) | paper | done | PAP-02 |
+| 第14回 | 2026-11-30 | [適応のガバナンスと忘却（PAM/GDA）](studies/2026-11-30_governed-adaptation_適応のガバナンスと忘却/README.md) | paper | done | PAP-03 |
+| 第16回 | 2026-11-30 | [鏡像の誤認と身体図式](studies/2026-11-30_mirror-test_鏡像の誤認と身体図式/README.md) | paper | done | PAP-03 |
+| 第18回 | 2026-11-30 | [身体化と安全の乖離（SayDo）](studies/2026-11-30_saydo_身体化と安全の乖離/README.md) | paper | done | PAP-04 |
+| 第19回 | 2026-11-30 | [ゲーム内コンパニオンと心](studies/2026-11-30_game-companions_ゲーム内コンパニオンと心/README.md) | paper | done | PAP-04 |
 
-残りの論文・記事（第7回〜第14回、第16回、第18回、第19回の9件）の検討は、次バッチ以降で順次作成する（未解決の宿題を参照）。
+2026-11-30 の第3バッチで、パイロット＋第1回〜第21回の全22件の検討が出揃った。今後は新しい回が公開されるたびに、その回の検討を追加していく。
 
 ---
 
@@ -66,6 +77,8 @@ GDL は JSON 形式の記述仕様であり、AI への渡し方（全文をそ�
 ### 関連する検討
 
 - [時間つきペルソナ記憶（ChronoDossier）](studies/2026-11-29_chronodossier_時間つきペルソナ記憶/README.md) — 失敗の大半が証拠の「提示の仕方」にあり、セクション全体の提示で修復された
+- [記述形式と文体の再現（PersonaFactory）](studies/2026-11-30_personafactory_記述形式と文体の再現/README.md) — 約74万件の合成ペルソナバンクで、記述の形式が文体の再現に効くことを示した
+- [有能すぎるペルソナ（AI Persona Dialogue Pipeline）](studies/2026-11-30_persona-dialogue-pipeline_有能すぎるペルソナ/README.md) — 記述から演技への変換で「有能化」の方向の歪みが入る
 - [4論文の横断分析](studies/2026-11-29_four-papers-synthesis_4論文の横断分析/README.md)
 
 ---
@@ -87,6 +100,10 @@ GDL の Lv2 は判断・行動パターンを規則として記述する設計�
 ### 関連する検討
 
 - [AIツインと判断の移転](studies/2026-11-29_ai-twin-judgment_AIツインと判断の移転/README.md) — 信号はペルソナカードではなく会話に乗り、声の再現でも過去評価の提示でも判断は移らなかった
+- [エージェント社会の構造](studies/2026-11-30_agent-social-structure_エージェント社会の構造/README.md) — 静的人格類似度はペア形成を予測せず、移植では受け手がドナーへ約60%寄った
+- [自己アンカー一貫性診断](studies/2026-11-30_self-anchor_自己アンカー一貫性診断/README.md) — 正解キーが作れない対象でも、自己報告と行動の相関で内部一貫性を測れる
+- [行動ログからの人格推定（LogToPersona）](studies/2026-11-30_logtopersona_行動ログからの人格推定/README.md) — 行動の痕跡から属性は逆算できる。記述の出自（自己申告／観察／推定）の問題
+- [有能すぎるペルソナ（AI Persona Dialogue Pipeline）](studies/2026-11-30_persona-dialogue-pipeline_有能すぎるペルソナ/README.md) — LLM 審査はペルソナの系統的なずれを見逃しうる。PTT 評価への警告
 - [過剰決定と合成回答者](studies/2026-11-29_over-determination_過剰決定と合成回答者/README.md) — モデルは「その人」ではなく「ペルソナ」に答え、平均像への回帰が起きる
 - [真実らしさと模倣](studies/2026-11-29_verisimilitude_真実らしさと模倣/README.md) — 「らしく見える」ことと「その人である」ことは別であり、Fidelity の解釈に留保が要る
 - [4論文の横断分析](studies/2026-11-29_four-papers-synthesis_4論文の横断分析/README.md)
@@ -110,6 +127,9 @@ GDL の Lv3 は形成史を扱うが、個々の事実項目に「いつの時�
 ### 関連する検討
 
 - [時間つきペルソナ記憶（ChronoDossier）](studies/2026-11-29_chronodossier_時間つきペルソナ記憶/README.md) — ドシエ＝不変の同一性＋段階つきタイムラインという構造が GDL の Lv1／Lv3 の関係と同型
+- [適応のガバナンスと忘却（PAM/GDA）](studies/2026-11-30_governed-adaptation_適応のガバナンスと忘却/README.md) — 実効的忘却と、事実のライフサイクル（狭める／訂正／反転／終了）
+- [覚えられていることの効果（Knocking on Mind's Door）](studies/2026-11-30_minds-door_覚えられていることの効果/README.md) — 記憶の継続性が、時間をまたいだ人格の体験を作る
+- [鏡像の誤認と身体図式](studies/2026-11-30_mirror-test_鏡像の誤認と身体図式/README.md) — 身体図式という自己モデルが人格の土台になる可能性
 - [4論文の横断分析](studies/2026-11-29_four-papers-synthesis_4論文の横断分析/README.md)
 
 ---
@@ -131,6 +151,9 @@ GDL の Lv3 は形成史を扱うが、個々の事実項目に「いつの時�
 ### 関連する検討
 
 - [パラソーシャル強化の測定（CoMPASS）](studies/2026-11-29_compass-parasocial_パラソーシャル強化の測定/README.md) — 全モデルが愛着のエスカレーションに引きずられ、決め手は事業者の学習後処理だった
+- [身体化と安全の乖離（SayDo）](studies/2026-11-30_saydo_身体化と安全の乖離/README.md) — 危険行動率はチャット14%からロボット制御47%へ。人格の評価と安全の評価は別物
+- [ゲーム内コンパニオンと心](studies/2026-11-30_game-companions_ゲーム内コンパニオンと心/README.md) — 「覚える」設計には記憶ガバナンスが要る。支える設計と依存させる設計の境界
+- [覚えられていることの効果（Knocking on Mind's Door）](studies/2026-11-30_minds-door_覚えられていることの効果/README.md) — 高齢者が AI に心を開く場面。開かれる側の設計責任
 - [コンパニオンとの別れ](studies/2026-11-29_companion-breakup_コンパニオンとの別れ/README.md) — 別れの場面の引き留め応答と、人格の「終わり方」の設計
 - [孤独と社会的代替](studies/2026-11-29_loneliness-review_孤独と社会的代替/README.md) — 代替か補完かという関係の位置づけが境界の前提になる
 - [感情的過依存の分類と検出](studies/2026-11-29_overreliance-taxonomy_感情的過依存の分類と検出/README.md) — 依存の兆候は分類・検出でき、境界は観察可能な振る舞いとして書ける
@@ -179,6 +202,7 @@ PTT の実験記録はモデル名と条件（無個性／GDL／事前知識）�
 ### 関連する検討
 
 - [過剰決定と合成回答者](studies/2026-11-29_over-determination_過剰決定と合成回答者/README.md) — ペルソナ属性が回答分散を説明する割合は合成 0.617／0.468 に対し人間 0.192。実効次元数も約5対約10と痩せていた
+- [矛盾を消さない人格再現（QuirkyMind）](studies/2026-11-30_quirkymind_矛盾を消さない人格再現/README.md) — 定義と表現の分離により、本物らしい矛盾を消さずに人格を定着させる。過剰決定への対案
 - （パイロット論文は [../persona-eval/refs.md](../persona-eval/refs.md) にも収録されている）
 
 ---
@@ -200,7 +224,7 @@ PTT の実験記録はモデル名と条件（無個性／GDL／事前知識）�
 
 ## 未解決の宿題
 
-- [ ] 残り9件（第7回〜第14回、第16回、第18回、第19回）の検討を作成する（次バッチ以降、回順に）
+- [x] 残りの検討（第7回〜第14回、第16回、第18回、第19回の11件）を作成する（2026-11-30 の第3バッチで完了し、全22件が出揃った）
 - [ ] 現行スキーマに「境界の持ち方」に相当する軸が存在するか確認する（PAP-04）
 - [ ] GDL v2 改訂案のレビュー時に、PAP-01〜PAP-05 の問いを合わせて判断する
 
@@ -212,4 +236,5 @@ PTT の実験記録はモデル名と条件（無個性／GDL／事前知識）�
 |---|---|
 | 2026-11-29 | カテゴリ新設。論点 PAP-01〜PAP-06 を立て、最初の5検討（論文4件＋横断分析）を登録 |
 | 2026-11-30 | 検討一覧に「SNS回」カラムを追加し、各検討を SNS投稿シリーズの回数と紐づけた。refs.md でも回を独立カラムにした |
+| 2026-11-30 | 第3バッチの検討11件（第7回〜第14回、第16回、第18回、第19回）を追加し、全22件が出揃った。各論点の「関連する検討」にも追加 |
 | 2026-11-29 | 第2バッチとして7検討（パイロット＋第1回〜第6回）を追加。残りは9件 |
