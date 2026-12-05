@@ -1,11 +1,11 @@
 # 論文からの知見 — 参考文献リスト
 
 > [README.md](README.md)（論点マップ）の検討に使う先行研究のリストです。
-> ★ = 精読メモ（検討）をこのカテゴリに作成済み。無印 = SNS投稿シリーズで内容を確認して取り上げたが、検討は未作成（次バッチ以降で作成）。2026-12-01 時点で、収録した全24件の検討が出揃っている。
+> ★ = 精読メモ（検討）をこのカテゴリに作成済み。無印 = SNS投稿シリーズで内容を確認して取り上げたが、検討は未作成（次バッチ以降で作成）。2026-12-04 時点で、収録した全26件の検討が出揃っている。
 > 「回」は SNS 投稿シリーズ「人格AIと読み解く」の回数（タイトル接頭辞と対応）。パイロットは番号なしの試行回。
 
 - 作成: 2026-11-29
-- 最終更新: 2026-12-01
+- 最終更新: 2026-12-04
 
 ---
 
@@ -20,6 +20,7 @@
 | 1-5 ★ | 第10回 | Alajrami, A. et al. LogToPersona: New Benchmark and Efficient Persona Prediction through Semantic Log Filtering | arXiv:2611.33510 | 行動ログから人格を予測する。記述の出自（観察か自己申告か） | PAP-02 | [検討](studies/2026-11-30_logtopersona_行動ログからの人格推定/README.md) |
 | 1-6 ★ | 第12回 | Chu, Y.-A. et al. QuirkyMind | arXiv:2611.31848 | 「癖」や矛盾を消さない人格再現。過剰決定への対案 | PAP-06 | [検討](studies/2026-11-30_quirkymind_矛盾を消さない人格再現/README.md) |
 | 1-7 ★ | 第21回 | Sturgill, N. & Choi, J. D. ChronoDossier: Long-Form Personas as Temporal Memory Representations | arXiv:2611.25407 | 提示の仕方が回復を決める。時間つき人物像の構造 | PAP-01, PAP-03 | [検討](studies/2026-11-29_chronodossier_時間つきペルソナ記憶/README.md) |
+| 1-8 ★ | 第25回 | Vennemeyer, D. et al. Natural Language Dictionaries: Learning Interpretable Decompositions of LLM Behavior | arXiv:2612.00242 | 行動ラベルは内部では別々の行動の束。記述の粒度をデータ駆動で決める | PAP-01, PAP-06 | [検討](studies/2026-12-04_nld_行動の分解と記述の粒度/README.md) |
 
 ## 2. 評価と測定
 
@@ -62,6 +63,7 @@
 | 6-1 ★ | 第8回 | Cho, I. et al. Knocking on Mind's Door: A Mixed-Methods Field Study of a Voice LLM Companion in Older Adults' Daily Lives | arXiv:2611.33727 | 高齢者の日常に入る音声コンパニオンの実地研究 | PAP-04 | [検討](studies/2026-11-30_minds-door_覚えられていることの効果/README.md) |
 | 6-2 ★ | 第11回 | Alisch, T. et al. Reproducible Social Structure Emerges From Free-Form Interaction Among LLM Agents | arXiv:2611.31543 | 静的人格類似度はペア形成を予測しない。人格は相互作用で現れる | PAP-02 | [検討](studies/2026-11-30_agent-social-structure_エージェント社会の構造/README.md) |
 | 6-3 ★ | 第16回 | Liu, X. et al. Embodied AI Fails the Mirror Test | arXiv:2611.33010 | 身体化した人格の自己モデル。鏡像の誤認 | PAP-03 | [検討](studies/2026-11-30_mirror-test_鏡像の誤認と身体図式/README.md) |
+| 6-4 ★ | 第24回 | Ren, J. et al. ATLAS: Agentic Harness for Whole-Body Intelligence from Human Video | arXiv:2611.39194 | 動画1本で人の動きの癖が移る。身体版PTTの検証案。Lv2は運動で移りLv3は写らない | PAP-02, PAP-03 | [検討](studies/2026-12-04_atlas_身体版PTTと動きの署名/README.md) |
 
 ---
 
@@ -74,3 +76,4 @@
 | 2026-11-30 | 「回」を独立カラムにし、全22件を SNS投稿シリーズの回数と明示的に紐づけた |
 | 2026-11-30 | 第3バッチの11件に★と検討へのリンクを追加し、全22件の精読メモが出揃った |
 | 2026-12-01 | 第22回・第23回を追加し全24件とした。2件とも検討を作成し★とリンクを付けた |
+| 2026-12-04 | 第24回・第25回を追加し全26件とした。2件とも検討を作成し★とリンクを付けた |
